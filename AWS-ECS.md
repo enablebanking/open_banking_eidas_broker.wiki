@@ -1,5 +1,3 @@
-# AWS ECS
-
 ### High-level diagram of the setup
 
 ![eidas broker setup diagram](https://ucarecdn.com/8104af37-9a49-4b11-97e9-b55a58abf0c1/-/preview/791x511/)
