@@ -1,4 +1,4 @@
-# Welcome to the open_banking_eidas_broker wiki!
+# eIDAS broker configuration guides
 
 These guides cover the setup of eIDAS broker for the most popular cloud platform providers. The document is intended for Enable Banking clients who aim to use dedicated environment with their own certificates with the cryptography offload.
 
