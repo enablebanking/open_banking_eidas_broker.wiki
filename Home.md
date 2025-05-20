@@ -7,3 +7,4 @@ These guides cover the setup of eIDAS broker for the most popular cloud platform
 ## Providers
 
 - [[AWS|AWS-ECS]]
+- [[Azure|Azure]]
